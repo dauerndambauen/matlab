@@ -1,7 +1,7 @@
 
 %alt a = 1:1:11
 a = linspace(1,11,11)
-b = linspace(-50,50,11) %hatte ich sogar schon richtig
+b = linspace(-50,50,11) %hatte ich sogar schon richtig :)
 b=b'
 
 
