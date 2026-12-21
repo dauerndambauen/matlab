@@ -1,0 +1,9 @@
+if taylorreihe(1) == sin(1)
+    fprintf("Gleich")
+
+function s = taylorreihe(N)
+n = 0;
+   while n < N
+       s = (-1)^n*(x^{2*n+1})/factorial(2*n+1);
+   end 
+end
