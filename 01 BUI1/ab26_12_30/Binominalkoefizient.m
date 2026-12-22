@@ -1,4 +1,4 @@
-t = binominal(49,6)
+t = binominal(49,6);
 
 
 function b = binominal(n,k)

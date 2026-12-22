@@ -2,7 +2,7 @@ x = [2,4,8,11,8,4,2,2.5,2];
 y = [2.5,4,3,4.5,6,5,6.5,4.5,2.5];
 
 tiledlayout(2,2)
-
+%subplot(2,2,1)
 nexttile
 plot(x,y);
 axis equal;
